@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy – Mental Clarity</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --border: #21262d;
+      --accent: #4fa3e0;
+      --accent2: #7ee8a2;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --heading-font: 'DM Serif Display', Georgia, serif;
+      --body-font: 'DM Sans', sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--body-font);
+      font-weight: 300;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    /* Background grid */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(var(--border) 1px, transparent 1px),
+        linear-gradient(90deg, var(--border) 1px, transparent 1px);
+      background-size: 48px 48px;
+      opacity: 0.4;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 80px 32px 120px;
+    }
+
+    /* Header */
+    header {
+      margin-bottom: 64px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .app-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 100px;
+      padding: 6px 16px 6px 8px;
+      margin-bottom: 28px;
+      font-size: 13px;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+
+    .app-badge .dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--accent2);
+      box-shadow: 0 0 8px var(--accent2);
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+
+    h1 {
+      font-family: var(--heading-font);
+      font-size: clamp(36px, 6vw, 52px);
+      font-weight: 400;
+      line-height: 1.15;
+      color: var(--text);
+      margin-bottom: 16px;
+    }
+
+    h1 em {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 48px;
+      padding: 32px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      transition: border-color 0.2s;
+    }
+
+    section:hover {
+      border-color: #30363d;
+    }
+
+    h2 {
+      font-family: var(--heading-font);
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--text);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    h2 .icon {
+      width: 32px; height: 32px;
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+
+    .icon-blue  { background: rgba(79,163,224,0.12); }
+    .icon-green { background: rgba(126,232,162,0.12); }
+    .icon-amber { background: rgba(255,199,0,0.12); }
+    .icon-red   { background: rgba(248,81,73,0.12); }
+    .icon-purple{ background: rgba(188,140,255,0.12); }
+
+    p { color: #c9d1d9; font-size: 15px; margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      margin-top: 12px;
+    }
+
+    ul li {
+      font-size: 15px;
+      color: #c9d1d9;
+      padding: 8px 0 8px 20px;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+    }
+
+    ul li:last-child { border-bottom: none; }
+
+    ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 12px;
+    }
+
+    .highlight-box {
+      background: rgba(79,163,224,0.06);
+      border: 1px solid rgba(79,163,224,0.2);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-top: 16px;
+      font-size: 14px;
+      color: var(--accent);
+    }
+
+    .contact-box {
+      background: rgba(126,232,162,0.06);
+      border: 1px solid rgba(126,232,162,0.2);
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin-top: 16px;
+    }
+
+    .contact-box a {
+      color: var(--accent2);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-box a:hover { text-decoration: underline; }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      margin-top: 64px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    footer span { color: var(--accent2); }
+
+    /* Fade-in animation */
+    .container > * {
+      animation: fadeUp 0.5s ease both;
+    }
+    header { animation-delay: 0s; }
+    section:nth-of-type(1) { animation-delay: 0.08s; }
+    section:nth-of-type(2) { animation-delay: 0.13s; }
+    section:nth-of-type(3) { animation-delay: 0.18s; }
+    section:nth-of-type(4) { animation-delay: 0.23s; }
+    section:nth-of-type(5) { animation-delay: 0.28s; }
+    section:nth-of-type(6) { animation-delay: 0.33s; }
+    section:nth-of-type(7) { animation-delay: 0.38s; }
+    footer { animation-delay: 0.43s; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+      .container { padding: 48px 20px 80px; }
+      section { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <div class="app-badge">
+      <span class="dot"></span>
+      Mental Clarity · Privacy Policy
+    </div>
+    <h1>Your data stays <em>yours.</em></h1>
+    <p class="meta">Effective date: March 11, 2025 &nbsp;·&nbsp; Daniel Gatungu</p>
+  </header>
+
+  <section>
+    <h2><span class="icon icon-blue">👁</span> Overview</h2>
+    <p>Mental Clarity ("the app") is built with your privacy as a priority. This policy explains what data the app collects, how it is used, and your rights as a user.</p>
+    <p>The app is developed and maintained by Daniel Gatungu, based in Nakuru, Kenya.</p>
+  </section>
+
+  <section>
+    <h2><span class="icon icon-green">📱</span> Data Stored on Your Device</h2>
+    <p>All personal tracking data is stored <strong>locally on your device only</strong>. This includes:</p>
+    <ul>
+      <li>Mood, focus, energy, and sleep entries you log</li>
+      <li>Journal entries and personal notes</li>
+      <li>App preferences and settings</li>
+      <li>Your Pro license activation status</li>
+    </ul>
+    <div class="highlight-box">
+      ℹ️ This data is never transmitted to any external server or shared with third parties.
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="icon icon-amber">❤️</span> Health Connect Integration</h2>
+    <p>If you grant permission, the app may read the following data from Android Health Connect:</p>
+    <ul>
+      <li>Sleep duration and quality</li>
+      <li>Heart rate readings</li>
+      <li>Heart rate variability (HRV)</li>
+    </ul>
+    <p>This data is read solely to display insights within the app. It is never uploaded, sold, or shared. You can revoke these permissions at any time via Android Settings → Health Connect → App permissions.</p>
+  </section>
+
+  <section>
+    <h2><span class="icon icon-purple">💳</span> Pro License & Payments</h2>
+    <p>The app offers an optional Pro upgrade. Payments are processed externally via <strong>PayPal</strong>. The app itself does not collect or store any payment information.</p>
+    <p>When you activate a Pro license, only the following is saved on your device:</p>
+    <ul>
+      <li>Your email address (used to validate your license)</li>
+      <li>Your license code</li>
+    </ul>
+    <p>This information never leaves your device.</p>
+  </section>
+
+  <section>
+    <h2><span class="icon icon-red">🚫</span> What We Do NOT Collect</h2>
+    <ul>
+      <li>No analytics or usage tracking</li>
+      <li>No advertising identifiers</li>
+      <li>No crash reporting data sent externally</li>
+      <li>No location data</li>
+      <li>No data is sold to third parties — ever</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="icon icon-green">🔔</span> Notifications</h2>
+    <p>The app may send local notifications (e.g. daily check-in reminders). These are generated entirely on-device. No notification content is transmitted externally. You can disable notifications at any time in your device settings.</p>
+  </section>
+
+  <section>
+    <h2><span class="icon icon-blue">✉️</span> Contact & Data Requests</h2>
+    <p>If you have any questions about this privacy policy, or wish to request deletion of any data associated with your account, please contact:</p>
+    <div class="contact-box">
+      <strong>Daniel Gatungu</strong><br/>
+      <a href="mailto:gatungudaniel7410@gmail.com">gatungudaniel7410@gmail.com</a><br/>
+      Nakuru, Kenya
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Daniel Gatungu · Mental Clarity App</p>
+    <p style="margin-top:8px;">Built with <span>♥</span> in Kenya · Last updated March 2025</p>
+  </footer>
+
+</div>
+</body>
+</html>

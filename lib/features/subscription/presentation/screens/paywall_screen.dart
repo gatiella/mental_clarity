@@ -9,7 +9,7 @@ import '../../../../core/theme/app_theme.dart';
 import '../providers/subscription_provider.dart';
 
 /// Set to false before releasing to production
-const bool kDevBypassEnabled = true;
+const bool kDevBypassEnabled = false;
 
 class PaywallScreen extends ConsumerStatefulWidget {
   const PaywallScreen({super.key});

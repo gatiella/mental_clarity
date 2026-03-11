@@ -11,14 +11,14 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 class LicenseConstants {
   /// Your PayPal.me links — update to your actual PayPal username
-  static const String paypalMonthlyUrl = 'https://paypal.me/YourName/3.99';
-  static const String paypalYearlyUrl  = 'https://paypal.me/YourName/29.99';
+static const String paypalMonthlyUrl = 'https://paypal.me/danielgatungu/3.99';
+static const String paypalYearlyUrl  = 'https://paypal.me/danielgatungu/29.99';
 
   static const String _proKey  = 'is_pro_user';
   static const String _codeKey = 'license_code';
 
   /// Secret salt — CHANGE THIS to your own random string, keep it private
-  static const String _salt = 'mcd_clarity_2024_xK9#pL2';
+  static const String _salt = 'xQ7!kP2mW9#nR4vL';
 }
 
 /// Offline license code generator & validator.
